@@ -1,0 +1,76 @@
+@import 'ol/ol.css';
+
+.ol-popup {
+    position: absolute;
+    background-color: white;
+    box-shadow: 0 0 10px rgba(0, 0, 0, 0.5);
+    padding: 10px;
+    border-radius: 10px;
+    border: 1px solid #cccccc;
+    bottom: 12px;
+    left: -50px;
+    max-width: 280px;
+    width: auto;
+    white-space: nowrap; 
+    display: inline-block;
+}
+
+.ol-popup:after, .ol-popup:before {
+    top: 100%;
+    border: solid transparent;
+    content: " ";
+    height: 0;
+    width: 0;
+    position: absolute;
+    pointer-events: none;
+}
+
+.ol-popup:after {
+    border-top-color: white;
+    border-width: 10px;
+    left: 48px;
+    margin-left: -10px;
+}
+
+.ol-popup:before {
+    border-top-color: #cccccc;
+    border-width: 11px;
+    left: 48px;
+    margin-left: -11px;
+}
+
+.ol-popup-closer {
+    text-decoration: none;
+    position: absolute;
+    top: 2px;
+    right: 8px;
+}
+
+.ts-dropdown {
+  max-height: 300px !important; /* puedes poner 250px, 400px, etc. */
+  overflow-y: auto !important;
+}
+
+/* Estilo del input de Tom Select */
+.ts-control {
+  @apply text-center text-base font-medium; /* centrado, más grande y semi-bold */
+  min-height: 42px;                       /* más alto */
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+/* Estilo del valor seleccionado */
+.ts-control .item {
+  @apply text-base font-semibold text-center; /* texto grande, más grueso y centrado */
+  width: 100%;                               /* ocupa todo el ancho */
+  display: flex;
+  justify-content: center;                   /* centra horizontalmente */
+  align-items: center;                       /* centra verticalmente */
+}
+
+/* Opciones del dropdown */
+.ts-dropdown .option {
+  @apply text-base text-center;  /* texto más grande y centrado */
+  padding: 0.75rem 1rem;       /* más espacio interno */
+}

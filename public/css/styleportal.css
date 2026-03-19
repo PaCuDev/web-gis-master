@@ -1,0 +1,45 @@
+html {
+    scroll-behavior: smooth;
+}
+
+/* Para tamaños pequeños (sm) y medianos (md), sin border-radius */
+@media (max-width: 1023px) {
+    /* Hasta lg */
+    .custom-image {
+        border-radius: 0;
+    }
+}
+
+/* Para tamaños grandes (lg), aplica el border-radius personalizado */
+@media (min-width: 1024px) {
+    .custom-image {
+        border-radius: 0 4.5rem 4.5rem 0;
+    }
+}
+/* Ensure no gap between image and header */
+.image-container {
+    background-color: #03b4ce; /* Mismo color que el fondo del lado derecho */
+}
+
+.fondoprincipal {
+    width: inherit !important;
+}
+
+.header {
+    height: 5.4vh;
+    background-color: #333333;
+}
+.backgroundcontenido {
+    background: linear-gradient(90deg, #333, #03b4ce);
+}
+.backgroundimagen {
+    background: linear-gradient(90deg, #03b4ce, #333);
+}
+
+.gradient {
+    background: linear-gradient(90deg, #ffffff 0%, #5dbcce 50%);
+}
+
+.gradient-button {
+    background-color: #5dbcce;
+}

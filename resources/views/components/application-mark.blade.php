@@ -1,0 +1,1 @@
+<img src="{{ asset('images/logo.png') }}" alt="Logo de la Aplicación" style="height: 40px;">
